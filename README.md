@@ -105,9 +105,3 @@ scripts/           Utility scripts
 * Advanced repository analysis
 * Custom tool integrations
 * Cloud deployment support
-
-## License
-
-This project includes modifications based on the OpenHands open-source project and follows the applicable license requirements.
-git add README.md
-git commit -m "Rewrite README"
